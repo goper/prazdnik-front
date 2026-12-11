@@ -1,0 +1,1 @@
+import{a_ as n}from"./wgBV3WBV.js";function t(){const r=n("prazdnik-support-open",()=>!1),e=n("prazdnik-support-order",()=>null);function o(u=null){e.value=u,r.value=!0}return{isOpen:r,orderId:e,open:o}}export{t as u};
