@@ -1,0 +1,1 @@
+import{a$ as t,o as a}from"./B5RBWWwL.js";function o(){const e=t("hydrated",()=>!1);return a(()=>{e.value=!0}),e}export{o as u};
